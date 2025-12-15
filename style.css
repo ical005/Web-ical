@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #1e1e2f, #2a2a40);
+    color: #fff;
+    margin: 0;
+}
+
+header {
+    padding: 20px 40px;
+    background: rgba(0,0,0,.4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.auth-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.auth-card {
+    background: rgba(255,255,255,.1);
+    backdrop-filter: blur(20px);
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #4f7cff;
+    color: white;
+    cursor: pointer;
+}
+
+.post {
+    background: rgba(255,255,255,.08);
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.post-header, .comment {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-header img, .comment img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
